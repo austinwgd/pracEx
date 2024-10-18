@@ -1,0 +1,42 @@
+Lab 5 Answers
+=============
+
+Full name:
+Banner ID:
+CSID: 
+
+Question 1
+==========
+Question: Briefly describe the overall purpose of this code base. What does the software do? 3-4 sentences is sufficient. 
+Answer:
+
+
+Question 2
+==========
+Question: Each round of the program has three phases. Describe what occurs within each phase and the interaction between classes during each phase.
+Answer: 
+
+
+Question 3
+==========
+Question: Which data structures does the Workshop class use?  
+Answer:
+
+
+Question 4
+==========
+Question: What would be the total energy gained during break time in a Workshop containing 6 builders and 4 makers?
+Answer: 
+
+
+Question 5
+==========
+Question: Consider a Workshop with 1 MakerElf and 1 BuilderElf. After 5 rounds:
+  i. How much energy should each Elf have remaining? 
+ ii. How many Trains were built? 
+iii. How many StuffedAnimals were built? 
+
+Answer:
+  i.
+ ii.
+iii.

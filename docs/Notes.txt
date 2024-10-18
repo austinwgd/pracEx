@@ -1,0 +1,46 @@
+Lab 5 Notes
+===========
+
+Full name:
+Banner ID:
+CSID:
+
+=======
+Example
+=======
+
+Class: Wood.java
+  Purpose: Represents a Wood material in the workshop
+  Collaborators: 
+    MakerElf.chopWood() created Wood objects
+    BuilderElf.build() received a Wood object as argument
+    Workshop stores Wood objects in a list
+  Comments: 
+    Wood is used in the Workshop by BuilderElf to build toy Trains. 
+    ...
+
+
+==========
+Class Notes
+===========
+
+
+Class:
+  Purpose:
+  Collaborators:
+  Comments: 
+
+Class:
+  Purpose:
+  Collabroators:
+  Comments: 
+
+**Add more as needed**
+
+
+================
+Additional Notes
+================
+
+
+
